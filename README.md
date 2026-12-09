@@ -51,7 +51,7 @@ I was actively involved in the practical investigation and completed the followi
 
 ## Project Report
 
-See the `forensic-case-report.pdf` file in this repository for the documented investigation process.
+See the [Forensic Case Report](./Forensic%20Case%20Report%20-%20DEPI%20Project%20Report.pdf) for the documented investigation process.
 
 ## Disclaimer
 
